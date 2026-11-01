@@ -12,7 +12,7 @@ Bachelor's student in Information and Computational Science, September 2024 – 
 
 ## Research Interests
 
-AI safety, adversarial machine learning, 3D point clouds, diffusion models, numerical computing, probability, and statistics.
+AI safety, adversarial machine learning, numerical computing, probability, and statistics.
 
 ## Honors
 
@@ -25,7 +25,6 @@ AI safety, adversarial machine learning, 3D point clouds, diffusion models, nume
 
 ## Projects
 
-- [Point Diffusion Cloud](https://github.com/no-reason/point-diffusion-cloud) — diffusion-based 3D point-cloud generation with PointCNN feature extraction
 - [Mathematics Notes](https://github.com/no-reason/blog) — mathematical writing from the WeChat public account
 - [YiYan Classroom](https://github.com/YiYanKeTang/YiYanKeTang) — collaborative educational software
 

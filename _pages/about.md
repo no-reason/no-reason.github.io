@@ -11,7 +11,7 @@ redirect_from: [/about/, /about.html]
     <p class="home-hero__eyebrow">Mathematics · Computer Science · Responsible AI</p>
     <h1>Yiyan Zhang</h1>
     <p><strong>Undergraduate, Information and Computational Science</strong><br>Dalian University of Technology</p>
-    <p class="home-hero__lead">I am an undergraduate student interested in AI safety, adversarial machine learning, 3D generative models, numerical computing, probability, and statistics. I enjoy connecting mathematical ideas with reliable computational methods.</p>
+    <p class="home-hero__lead">I am an undergraduate student interested in AI safety, adversarial machine learning, numerical computing, probability, and statistics. I enjoy connecting mathematical ideas with reliable computational methods.</p>
     <div class="quick-links" aria-label="Profile links">
       <a href="https://github.com/no-reason">GitHub</a><a href="mailto:20241012120@mail.dlut.edu.cn">Email</a><a href="/cv/">CV</a><a href="https://blog.csdn.net/qq_47188574">CSDN</a><a href="/blog/#wechat">WeChat</a>
     </div>
@@ -29,12 +29,11 @@ I study Information and Computational Science at the School of Mathematical Scie
 
 ## Research Interests
 
-<div class="tag-list" aria-label="Research interests"><span class="tag">AI Safety</span><span class="tag">Adversarial Machine Learning</span><span class="tag">3D Point Clouds</span><span class="tag">Diffusion Models</span><span class="tag">Numerical Computing</span><span class="tag">Probability &amp; Statistics</span></div>
+<div class="tag-list" aria-label="Research interests"><span class="tag">AI Safety</span><span class="tag">Adversarial Machine Learning</span><span class="tag">Numerical Computing</span><span class="tag">Probability &amp; Statistics</span></div>
 
 ## Projects
 
 <div class="card-grid">
-  <article class="academic-card"><p class="card-meta">Python · PyTorch · 3D Learning</p><h3><a href="https://github.com/no-reason/point-diffusion-cloud">Point Diffusion Cloud</a></h3><p>A public baseline for ongoing work on backdoor attacks in diffusion-based 3D point-cloud generation.</p></article>
   <article class="academic-card"><p class="card-meta">Python · Educational Software</p><h3><a href="https://github.com/YiYanKeTang/YiYanKeTang">YiYan Classroom</a></h3><p>An educational software project developed with a collaborative student team.</p></article>
   <article class="academic-card"><p class="card-meta">HTML · Mathematical Writing</p><h3><a href="https://github.com/no-reason/blog">Mathematics Notes</a></h3><p>A collection of mathematical notes, including articles first published through my WeChat public account.</p></article>
 </div>

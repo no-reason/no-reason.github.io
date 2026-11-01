@@ -30,7 +30,7 @@ author_profile: true
 
 <div class="card-grid">
   <article class="academic-card"><h3>AI Safety and Robustness</h3><p>Studying adversarial machine learning and methods for building more reliable models.</p></article>
-  <article class="academic-card"><h3>3D Generative Modeling</h3><p>Exploring diffusion-based generation, backdoor robustness, and representation learning for 3D point clouds.</p></article>
+  <article class="academic-card"><h3>Reliable Machine Learning</h3><p>Studying mathematical and computational approaches to model robustness, evaluation, and dependable learning.</p></article>
   <article class="academic-card"><h3>Mathematical Foundations</h3><p>Strengthening foundations in probability, statistics, numerical analysis, and optimization.</p></article>
 </div>
 
