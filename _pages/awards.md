@@ -11,11 +11,12 @@ author_profile: true
     <p class="card-meta">Mathematical Competitions</p><h2>Mathematics</h2>
     <div class="honor-entry"><time>Grade 10</time><div><strong>Provincial Second Prize</strong><span>Chinese High School Mathematics League</span></div></div>
     <div class="honor-entry"><time>Grade 11</time><div><strong>Provincial Second Prize</strong><span>Chinese High School Mathematics League</span></div></div>
+    <div class="honor-entry"><time>2026</time><div><strong>First Prize · 1st Place</strong><span>Liaoning Provincial Undergraduate Mathematics Competition, Preliminary Round</span></div></div>
     <div class="honor-entry"><time>2024</time><div><strong>National First Prize · 4th in Liaoning</strong><span>16th CMC Preliminary Round, Mathematics Category A</span></div></div>
     <div class="honor-entry"><time>2025</time><div><strong>National Third Prize</strong><span>16th CMC Finals, Lower-Division Mathematics Category</span></div></div>
     <div class="honor-entry"><time>2025</time><div><strong>First Prize</strong><span>Dalian Mathematics Competition</span></div></div>
     <div class="honor-entry"><time>2026</time><div><strong>First Prize · 1st Place in Dalian</strong><span>Dalian Mathematics Competition</span></div></div>
-    <div class="honor-entry"><time>2025 &amp; 2026</time><div><strong>First Prize · twice</strong><span>Joint Mathematics Competition Summer Camp; highest-ranked member of the DUT delegation in both editions</span></div></div>
+    <div class="honor-entry"><time>2025 &amp; 2026</time><div><strong>Two First Prizes</strong><span>Joint Mathematics Competition Summer Camp; highest-ranked member of the DUT delegation in both editions</span></div></div>
     <div class="honor-entry"><time>2025</time><div><strong>First Prize · 2nd Overall</strong><span>Shuchuan Cup Inter-university Mathematics Competition · RMB 5,000 first-prize award</span></div></div>
     <p class="honor-note"><strong>Context.</strong> The joint summer camp is co-organized by mathematics schools at Dalian University of Technology, Sichuan University, the University of Science and Technology of China, and partner universities for invited students preparing for the CMC. The Shuchuan Cup is hosted by Sichuan University and invites mathematics students from USTC, DUT, and other universities.</p>
   </section>

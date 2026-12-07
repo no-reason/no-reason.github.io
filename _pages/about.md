@@ -43,12 +43,13 @@ I study Information and Computational Science at the School of Mathematical Scie
 ## Honors & Awards
 
 <div class="award-list">
-  <div class="award-row"><div class="award-year">2025</div><div><div class="award-title">National Third Prize, CMC Finals</div><div class="award-detail">Lower-Division Mathematics Category</div></div></div>
-  <div class="award-row"><div class="award-year">2025</div><div><div class="award-title">First Prize, Shuchuan Cup · 2nd Overall</div><div class="award-detail">Inter-university mathematics competition hosted by Sichuan University</div></div></div>
+  <div class="award-row"><div class="award-year">2026</div><div><div class="award-title">First Prize · 1st Place</div><div class="award-detail">Liaoning Provincial Undergraduate Mathematics Competition, Preliminary Round</div></div></div>
   <div class="award-row"><div class="award-year">2026</div><div><div class="award-title">First Prize · 1st Place in Dalian</div><div class="award-detail">Dalian Mathematics Competition</div></div></div>
-  <div class="award-row"><div class="award-year">2025–26</div><div><div class="award-title">Two First Prizes, Joint Mathematics Competition Summer Camp</div><div class="award-detail">Highest-ranked member of the DUT delegation in both editions</div></div></div>
+  <div class="award-row"><div class="award-year">2025</div><div><div class="award-title">National Third Prize, CMC Finals</div><div class="award-detail">Lower-Division Mathematics Category</div></div></div>
+  <div class="award-row"><div class="award-year">2025</div><div><div class="award-title">First Prize · 2nd Overall</div><div class="award-detail">Shuchuan Cup Inter-university Mathematics Competition · RMB 5,000 first-prize award</div></div></div>
+  <div class="award-row"><div class="award-year">2025–26</div><div><div class="award-title">Two First Prizes</div><div class="award-detail">Joint Mathematics Competition Summer Camp; highest-ranked member of the DUT delegation in both editions</div></div></div>
+  <div class="award-row"><div class="award-year">2025</div><div><div class="award-title">First Prize, Liaoning Division</div><div class="award-detail">China Undergraduate Mathematical Contest in Modeling (CUMCM)</div></div></div>
   <div class="award-row"><div class="award-year">2026</div><div><div class="award-title">Taoli Bread Alumni Scholarship</div><div class="award-detail">University-wide donor-funded scholarship · RMB 20,000</div></div></div>
-  <div class="award-row"><div class="award-year">2025</div><div><div class="award-title">First Prize, Liaoning Division, CUMCM</div><div class="award-detail">China Undergraduate Mathematical Contest in Modeling</div></div></div>
 </div>
 
 [View the honors matrix →](/awards/)
@@ -56,6 +57,7 @@ I study Information and Computational Science at the School of Mathematical Scie
 ## Recent Updates
 
 <div class="timeline">
+  <div class="timeline__item"><span class="timeline__date">2026.12</span><p>Received First Prize (1st Place) in the preliminary round of the Liaoning Provincial Undergraduate Mathematics Competition.</p></div>
   <div class="timeline__item"><span class="timeline__date">2026.07</span><p>Received Honorable Mention at the ICPC China Shenyang National Invitational Programming Contest.</p></div>
   <div class="timeline__item"><span class="timeline__date">2026.06</span><p>Received Third Prize in the national finals of the Lanqiao Cup, C/C++ Programming University Group A.</p></div>
   <div class="timeline__item"><span class="timeline__date">2026.05</span><p>Received Third Prize in the second Sanwei Tiandi Award for Innovation and Honorable Mention at the CCPC Nanchang National Invitational.</p></div>
@@ -65,4 +67,4 @@ I study Information and Computational Science at the School of Mathematical Scie
 
 ## Links
 
-For code and project work, visit [GitHub](https://github.com/no-reason). My [CSDN blog](https://blog.csdn.net/qq_47188574) focuses on competitive programming, Linux, and systems practice; the [Writing page](/blog/) introduces my mathematics-focused WeChat public account.
+For code and project work, visit [GitHub](https://github.com/no-reason). My [CSDN blog](https://blog.csdn.net/qq_47188574) focuses on competitive programming, Linux, and systems practice; the [Blog & Writing page](/blog/) introduces my mathematics-focused WeChat public account.

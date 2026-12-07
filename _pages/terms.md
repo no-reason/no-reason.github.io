@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-12-07
 ---
 
 {% include base_path %}
@@ -9,31 +9,33 @@ modified: 2016-06-06
 
 ## Privacy Policy
 
-The privacy of my visitors is extremely important. This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
-
-First and foremost, I will never share your email address or any other personal information to anyone without your direct consent.
+The privacy of my visitors is important. This Privacy Policy outlines the types of information that may be collected when you visit this site and how it is used.
 
 ### Log Files
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+Like many websites, this site may use log files to understand when, from where, and how often traffic flows to the site. The information in these log files may include:
 
-* Internet Protocol addresses (IP)
+* Internet Protocol (IP) addresses
 * Types of browser
 * Internet Service Provider (ISP)
 * Date and time stamp
 * Referring and exit pages
 * Number of clicks
 
-All of this information is not linked to anything that is personally identifiable.
+This information is not linked to anything that is personally identifiable.
 
-### Cookies and Web Beacons
+### Cookies
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](https://disqus.com) the next time you leave a comment.
+This site does not set advertising or tracking cookies of its own. Any cookies that may be present are used only for basic site functionality. You can disable cookies at any time through your web browser options; instructions for doing so can be found on the specific web browsers' websites.
 
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
+### External Links
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
+This site links to external services such as GitHub, CSDN, and my WeChat public account. I have no control over the privacy practices of those third-party sites, and you should review their respective privacy policies.
 
-#### Google Analytics
+## Terms of Use
 
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](https://www.google.com/analytics/learn/privacy.html).
+The content on this site is provided for informational purposes only. Unless otherwise stated, the written material and notes are my own work. Please do not republish substantial portions without attribution.
+
+## Contact
+
+If you have any questions about this Privacy Policy or these Terms, you can reach me at [20241012120@mail.dlut.edu.cn](mailto:20241012120@mail.dlut.edu.cn).
